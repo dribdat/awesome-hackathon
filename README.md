@@ -119,6 +119,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 ### Teambuilding
 
 - [Dridbot](https://github.com/dribdat/dridbot) - Multiplatform chatbot, for pepping up the experience for participants and organizers of hackathons.
+- [Idea Boost](https://ideaboost.dev) - Free browser-based tool for hackathon teams to go from problems to a chosen idea: sticky notes, How Might We questions and dot voting (English/Japanese).
 - [Steps to Building an Effective Team](https://hr.berkeley.edu/hr-network/central-guide-managing-hr/managing-hr/interaction/team-building/steps) - A bullet-point list from UC Berkeley.
 - [Team Builder for MS Teams](https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/hackathon-team-builder-a-teams-tab-application/ba-p/3334437) - Sample app that allows hackathon participants to form a team based on challenges they want to tackle.
 - [Team building activities](https://www.sessionlab.com/blog/team-building-activities/) - 64 fun ideas from SessionLab.
