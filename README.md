@@ -140,6 +140,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [Eventflare's Journal](https://eventflare.io/journal/crafting-effective-hackathon-judging-criteria-a-step-by-step-guide) - Strategies for determining criteria & [recruiting judges](https://eventflare.io/journal/how-to-select-the-right-hackathon-judges-for-your-event).
 - [Expo Table app](https://github.com/nealrs/expo#fork-destination-box) - Create a Devpost Expo table frontend.
 - [Evaluation Manual](https://github.com/mayurah/Evaluation-Manual) - Older guidance sourced from Hacker Earth.
+- [Founder Meetup Kit](https://github.com/unicorn-embassy/founder-meetup-kit#or-take-one-file) - Printable judge cards and an offline score sheet for a pitch contest.
 - [Gavel](https://github.com/anishathalye/gavel) - A project expo judging system by HackMIT that uses fancy math to get good results.
 - [MLH Judging Plan](https://guide.mlh.io/general-information/judging-and-submissions/judging-plan) - A science-fair type approach to evaluation.
 - [Rankeer](https://github.com/Lucasbrunoferreira/rankeer) - An elaborate student project about management and evaluation of hackathons.
