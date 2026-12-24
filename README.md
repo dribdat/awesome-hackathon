@@ -107,6 +107,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 
 ### Promoting
 
+- [AI Contest](https://aicontest.info/) ([list](https://github.com/nietzsci/AiContestInfo)) - AI hackathons and competitions open for entry worldwide, with prizes, deadlines and eligibility checked against each official site.
 - [Hackathon Sponsorship](https://github.com/Neuro-Hack/sponsorship#readme) 🕶️  A crowdsourced 'Awesome List' of companies to contact.
 - [Hackalist](https://github.com/Hackalist/Hackalist.github.io#readme) - A list of upcoming hackathons from around the world.
 - [Hack Club](https://github.com/hackclub/hackathons#readme) - A curated list of hackathons organized for high schoolers.
