@@ -115,6 +115,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [Scrapbook](https://github.com/hackclub/scrapbook) by HackClub - A daily streak system & portfolio for your projects.
 - [Open Source Events](https://github.com/Catalyst-IN/OpenSourceEvents-Frontend) - This website contains a monthly calendar of events and hackathons (project is archived as of Feb 5, 2024).
 - [Upcoding](https://github.com/sahanmndl/UpCoding-Web) - Get event details of competitive programming contests, hackathons etc.
+- [vibemachine](https://vibemachine.club) - Aggregator of open Web3, crypto and AI hackathons worldwide with deadlines, prize pools, tracks and an ICS calendar, refreshed every 4 hours (Russian UI).
 
 ### Teambuilding
 
