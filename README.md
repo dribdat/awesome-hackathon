@@ -89,6 +89,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [Microsoft](https://www.microsoft.com/en-us/garage/blog/category/hackathons/) sponsors and [offers advice](https://learn.microsoft.com/en-us/power-platform/guidance/adoption/hackathons) for hackathons - see the [AcademicContent](https://github.com/microsoft/AcademicContent/blob/main/hackathon-content.md) repo for participants.
 - [Nosu](https://www.nosu.io/) (formerly Sprint.dev) proprietary tools to manage hackathons, aiming to upend tech recruiting by quantifying hackathon performance.
 - [Random Hacks of Kindness](https://github.com/randomhacks) global hackathon series for charities, non-profits and social enterprise (see also: [RHOK, Jr.](https://rhokjr.org/)).
+- [SmartSNG.Dev](https://events.smartsng.dev/) is an international non-profit software engineering association that regularly organises online hackathons ([GENESIS](https://genesis.smartsng.dev/en) and [VibeHack](https://vibehack.smartsng.dev/)).
 - [sprintd](https://sprintd.org/) - Hackathon advisory and platform with profiles, sprints, teams, outcomes. Built in Switzerland by members of StartHack, available in Early Access.
 - [Tulula](https://www.youtube.com/@TululaInc/videos) (discontinued) used to run competitions and hackathons based on an [online platform](https://tulula.gitbook.io/docs/setup-guide/quick-start).
 - [Unstop](https://unstop.com/) provides virtual event platforms to organize hackathons and coding tests.
