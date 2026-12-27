@@ -110,6 +110,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [Hackathon Sponsorship](https://github.com/Neuro-Hack/sponsorship#readme) 🕶️  A crowdsourced 'Awesome List' of companies to contact.
 - [Hackalist](https://github.com/Hackalist/Hackalist.github.io#readme) - A list of upcoming hackathons from around the world.
 - [Hack Club](https://github.com/hackclub/hackathons#readme) - A curated list of hackathons organized for high schoolers.
+- [Hackathon Calendar](https://hackathon.51winwin.com/en) - A Chinese and English calendar of hackathons in China and online, with separate registration and project deadlines.
 - [Hackamaps](https://hackamaps.com) - A global hackathon map and discovery tool for finding events, prize pools, and co-founders.
 - [Hack-HQ](https://github.com/Hack-HQ/hackhq) ([www](https://hacking-hq.com/)) - A curated, community-driven list of open & upcoming hackathons, updated automatically.
 - [Scrapbook](https://github.com/hackclub/scrapbook) by HackClub - A daily streak system & portfolio for your projects.
