@@ -26,6 +26,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [Hack the Back](https://github.com/hackthevalley/hack-the-back) - An elegant backend, with ready-made GraphQL and REST endpoints. `python`
 - [Hackathon Management System](https://github.com/Teplitsa/hackathon) - A comprehensive WordPress plugin by [Teplitsa](https://hms.te-st.org/). `php`
 - [Hackerspace3](https://github.com/govhackaustralia/hackerspace3) - Competition Management System for the GovHack Hackathon. `ruby`
+- [HackJury](https://github.com/b5x0/hackjury) - Self-hosted submissions, judging and live leaderboard, with correction for strict judges. In English, French and Arabic. `js`
 - [Halo](https://github.com/tcnj-acm/halo) - Hackathon Management System built on Django. `python`
 - [Hibiscus](https://github.com/HackSC/hibiscus) - An all-in-one, plug-and-play hackathon platform, created for HackSC. `js` `python`
 - [JunctionApp](https://github.com/hackjunction/JunctionApp) - All-in-one hackathon platform for organisers, maintained by Junction. `js`
