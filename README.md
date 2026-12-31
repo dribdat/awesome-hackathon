@@ -103,6 +103,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [Hackme](https://github.com/p1utoze/Hackme) (unmaintained?) - Minimalistic hackathon registration and participant status monitoring.
 - [HaQR](https://github.com/drewthoennes/HaQR) (unmaintained) - A modular QR code management system for hackathons and other events.
 - [Hubot-RedisRed](https://github.com/Detry322/hubot-redisred) - As well as [hubot-group](https://github.com/anishathalye/hubot-group), [hubot-conf](https://github.com/anishathalye/hubot-conf), [hubot-shortcut](https://github.com/anishathalye/hubot-shortcut) by HackMIT are [Hubot](https://hubot.github.com/) plugins to make organizing easier.
+- [Otkrytka](https://otkrytka.agentspore.com/) - Collect thank-you notes and photos from participants for hackathon mentors and volunteers, then embed the group card on the event page.
 - [Planning Kit](https://hackathon-planning-kit.org/) - Get information about how to design a hackathon that fits your needs.
 
 ### Promoting
