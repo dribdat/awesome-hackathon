@@ -104,6 +104,7 @@ By _awesome 🕶️ hackathon platforms_, we mean web or mobile applications tha
 - [HaQR](https://github.com/drewthoennes/HaQR) (unmaintained) - A modular QR code management system for hackathons and other events.
 - [Hubot-RedisRed](https://github.com/Detry322/hubot-redisred) - As well as [hubot-group](https://github.com/anishathalye/hubot-group), [hubot-conf](https://github.com/anishathalye/hubot-conf), [hubot-shortcut](https://github.com/anishathalye/hubot-shortcut) by HackMIT are [Hubot](https://hubot.github.com/) plugins to make organizing easier.
 - [Planning Kit](https://hackathon-planning-kit.org/) - Get information about how to design a hackathon that fits your needs.
+- [Table Card Press](https://pankov-d.github.io/offline-helpers/tables/#seat-markers) - Print folded signs with project names and table numbers for a demo fair, up to six per A4 or Letter sheet.
 
 ### Promoting
 
